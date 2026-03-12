@@ -55,12 +55,3 @@ tensorflow==2.7.0
 
 ---
 
-## 📬 Want to Contribute?  
-
-Feel free to **fork** the repo, submit **pull requests**, or suggest ideas to improve the model or app! 🌟
-
----
-
-## 👤 Author  
-
-**GANESH REDDY KOVVURI **  
